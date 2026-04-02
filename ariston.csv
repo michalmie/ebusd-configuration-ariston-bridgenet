@@ -406,8 +406,8 @@ r,energymgr,dhw_thermal_cleansing_mode,DHW Thermal Cleansing Function,,18,2000,0
 b,energymgr,dhw_thermal_cleansing_mode,DHW Thermal Cleansing Function,,fe,200e,0b20,,,onoff
 w,energymgr,dhw_thermal_cleansing_mode,DHW Thermal Cleansing Function,,fe,2020,0b20,,s,onoff
 b,energymgr,dhw_current_target_temp,DHW Current Target Temp,,fe,2010,6147,,,SIN,10,°C
-
-
+r,energymgr,dhw_boost,DHW Boost,,18,2000,1e22,,s,onoff
+w,energymgr,dhw_boost,DHW Boost,,fe,2020,1e22,,s,onoff
 
 # Broadcast reading and writing of operating modes, thanks to @pawgac
 b,energymgr,heating_status,Heating Status,,fe,200f,0120,,,onoff
